@@ -1,27 +1,33 @@
-# 💫 About Me:
-🔭 I’m currently working on:<br>Web development projects, dashboards, and real-world applications using HTML, CSS, JavaScript, and databases.<br>👯 I’m looking to collaborate on:<br>Web apps, open-source projects, automation scripts, and beginner-friendly full-stack projects.<br>🤝 I’m looking for help with:<br>Advanced backend concepts, system design basics, and improving code structure & scalability.<br>🌱 I’m currently learning:<br>Full-stack web development, SQL & databases, APIs, and advanced C++ / Python concepts.<br>💬 Ask me about:<br>C++, Python automation, web development basics, databases, and problem-solving.<br>⚡ Fun fact:<br>I love turning real-world problems into code and learning by building projects 🚀
+# Hashim Javed
 
+Full-stack developer working with TypeScript, Next.js and PostgreSQL.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/CBmrn82T) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/HashimJaved) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hashim07__) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/HashimJaved) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/HashimJave69) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hj4881070910@gmail.com) 
+I'm a Web Developer at The Start Up Leads, where I've built 20+ client websites, and a Computer Science student at Government College University Lahore (2024 – 2028).
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=plastic&logo=adobe%20illustrator&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=hash-j&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=hash-j&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=hash-j&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[LinkedIn](https://www.linkedin.com/in/hashim-javed-dev/) · [Email](mailto:hashim.ghub@gmail.com)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=hash-j&theme=shadow_green&no-frame=true&no-bg=false&margin-w=4)
+## Projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+### WP Sentinel
+TypeScript, Next.js, PostgreSQL, PHP
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=hash-j&limit=5&theme=shadow_green&combine_all_yearly_contributions=true)
+A WordPress malware scanner and dashboard. It watches 23 live client sites for malware, downtime and expiring certificates, using 60+ detection rules. I built it after cleaning malware from 16 hacked websites.
 
----
-[![](https://visitcount.itsvg.in/api?id=hash-j&icon=0&color=3)](https://visitcount.itsvg.in)
+*The code is private because it protects live client sites. I'm happy to walk through it.*
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### [WatchFlow](https://github.com/hash-j/WatchFlow)
+TypeScript, Next.js, PostgreSQL, Supabase · [Live site](https://watchflow-movies.vercel.app)
+
+A private movie library with scheduled viewings and push reminders. Row-level security protects all 16 database tables, and 1,262 automated tests back it up.
+
+### BLUFF (in development)
+TypeScript, Node.js, Colyseus, React Native
+
+A multiplayer card game with private online rooms for 2 to 6 players. The server and the mobile app share one TypeScript game engine.
+
+## Skills
+
+- **Languages:** TypeScript, JavaScript, SQL, PHP, Python, HTML, CSS
+- **Frameworks:** Next.js, React, Node.js, React Native, Tailwind CSS
+- **Databases:** PostgreSQL, Supabase, MySQL
+- **Tools and cloud:** Git, GitHub Actions, Vercel, Vitest, Playwright, WordPress, Elementor
