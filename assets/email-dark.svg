@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 48" width="132" height="48" role="img" aria-label="Email me">
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.st{stroke:#f2f6fb}</style>
+<rect y="6" width="132" height="42" rx="9" fill="#0f1826"/><rect width="132" height="42" rx="9" fill="#1d2a3f"/><g transform="translate(16 11)" fill="#f2f6fb"><path d="M2 4h17v13H2zM2.5 5l8 6.5 8-6.5" fill="none" stroke-width="1.8" stroke-linejoin="round" class="st"/></g><text x="46" y="27" font-size="16" font-weight="600" fill="#f2f6fb">Email me</text>
+</svg>
