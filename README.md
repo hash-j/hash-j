@@ -30,7 +30,7 @@ I'm a full-stack developer from Lahore, Pakistan. I build with **TypeScript, Nex
 
 </div>
 
-<details>
+<details open>
 <summary><b>More about each project</b></summary>
 
 #### WP Sentinel
