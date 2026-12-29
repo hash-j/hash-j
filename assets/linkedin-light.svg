@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 48" width="128" height="48" role="img" aria-label="LinkedIn">
-<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.st{stroke:#ffffff}</style>
-<rect y="6" width="128" height="42" rx="9" fill="#1b479a"/><rect width="128" height="42" rx="9" fill="#2a69dc"/><g transform="translate(16 11)" fill="#ffffff"><path d="M3 7h3.4v10H3zM4.7 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM8.6 7h3.2v1.4c.5-.9 1.6-1.7 3.2-1.7 3.4 0 4 2.1 4 5V17h-3.4v-4.7c0-1.2-.1-2.5-1.7-2.5s-1.9 1.2-1.9 2.5V17H8.6z"/></g><text x="46" y="27" font-size="16" font-weight="600" fill="#ffffff">LinkedIn</text>
-</svg>

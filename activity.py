@@ -5,14 +5,9 @@ USER = "hash-j"
 OUT = pathlib.Path(__file__).parent / "assets"
 FONT = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
 # Each level is (top, front, side) so the bars look lit from above.
-THEMES = {
-    "dark": dict(bg=("#101927", "#0b111b"), line="#233044", edge="#070b12", muted="#93a3b8", scan="#7db4ff",
-                 levels=[("#1b2638", "#141d2c", "#101725"), ("#2b5596", "#1f4076", "#183259"), ("#3f7ad6", "#2c5cab", "#214785"),
-                         ("#5b9dff", "#3a78d8", "#2a5aa6"), ("#a5ccff", "#6ba6fb", "#4a82d6")]),
-    "light": dict(bg=("#ffffff", "#f2f6fb"), line="#d3dce8", edge="#c3cede", muted="#53637a", scan="#1f5fd0",
-                  levels=[("#e6ecf4", "#d3dce8", "#c6d1df"), ("#b5d0fb", "#93b8f0", "#7ea5e0"), ("#7fb0fa", "#5b93ea", "#4a7fd2"),
-                          ("#4a86ee", "#2f69cf", "#2557b0"), ("#1f5fd0", "#17499f", "#113a80")]),
-}
+THEME = dict(bg=("#1a1411", "#0d0a09"), line="#3d2a1f", edge="#060403", muted="#c4b2a5", scan="#ff8a3d", wash=("#ec480b", .34),
+             levels=[("#33261f", "#241a15", "#1a120e"), ("#8a3a10", "#64280a", "#481c06"), ("#cc5714", "#9a3f0d", "#702c08"),
+                     ("#ff8a3d", "#dc5f17", "#a3430d"), ("#ffd0a6", "#ff9d59", "#dd6f27")])
 
 
 def fetch():
@@ -59,7 +54,7 @@ def draw(weeks, t):
                                 f'<path class="l" style="--h:{h * .8:.1f}px;{delay}" {lid}')
     span = len(weeks) * sx
     ax, ay = x0 - 4, y0 - 66
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-label="A year of GitHub contributions as 3D bars">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" viewBox="-10 -10 {width + 20} {height + 20}" width="{width + 20}" height="{height + 20}" role="img" aria-label="A year of GitHub contributions as 3D bars">
 <style>
 .b{{animation:grow 10s ease-out infinite}}
 @keyframes grow{{0%,100%{{transform:scaleY(1)}}2%{{transform:scaleY(.2)}}12%{{transform:scaleY(1)}}}}
@@ -71,9 +66,12 @@ def draw(weeks, t):
 text{{font:12px {FONT};fill:{t["muted"]}}}
 </style>
 <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="{t["bg"][0]}"/><stop offset="1" stop-color="{t["bg"][1]}"/></linearGradient>
+<radialGradient id="wash" cx=".95" cy=".1" r=".75"><stop stop-color="{t["wash"][0]}" stop-opacity="{t["wash"][1]}"/><stop offset="1" stop-color="{t["wash"][0]}" stop-opacity="0"/></radialGradient>
 <linearGradient id="sc" x2="0" y2="1"><stop stop-color="{t["scan"]}" stop-opacity="0"/><stop offset="1" stop-color="{t["scan"]}" stop-opacity=".7"/></linearGradient></defs>
+<rect x="-10" y="-10" width="{width + 20}" height="{height + 20}" fill="{t["bg"][1]}"/>
 <rect x=".5" y="7" width="{width - 1}" height="{height - 8}" rx="12" fill="{t["edge"]}"/>
 <rect x=".5" y=".5" width="{width - 1}" height="{height - 8}" rx="12" fill="url(#bg)" stroke="{t["line"]}"/>
+<rect x="1" y="1" width="{width - 2}" height="{height - 9}" rx="11.5" fill="url(#wash)"/>
 {"".join(bars)}
 {"".join(months)}
 <path class="s" fill="url(#sc)" d="M{ax} {ay}v66l{7 * dx:.1f} {7 * dy:.1f}v-66z"/>
@@ -84,5 +82,4 @@ text{{font:12px {FONT};fill:{t["muted"]}}}
 if __name__ == "__main__":
     weeks = fetch()
     assert len(weeks) >= 52, "GitHub returned an incomplete year"
-    for name, theme in THEMES.items():
-        (OUT / f"activity-{name}.svg").write_text(draw(weeks, theme), encoding="utf-8", newline="\n")
+    (OUT / "activity.svg").write_text(draw(weeks, THEME), encoding="utf-8", newline="\n")
